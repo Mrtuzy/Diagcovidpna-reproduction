@@ -1,0 +1,4 @@
+Method,Accuracy (%),F-measure (%),Precision (%),Recall (%)
+Model 8,96.06,96.05,96.09,96.06
+Model 9,95.00,94.99,95.10,95.00
+Model 10,95.50,95.49,95.65,95.50

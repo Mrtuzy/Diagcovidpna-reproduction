@@ -1,0 +1,13 @@
+Model 10 Classification Report
+==================================================
+
+              precision    recall  f1-score   support
+
+       Covid     0.9978    0.9956    0.9967       900
+      Normal     0.9867    0.9889    0.9878       900
+   Bacterial     0.9563    0.8756    0.9142       900
+       Viral     0.8852    0.9600    0.9211       900
+
+    accuracy                         0.9550      3600
+   macro avg     0.9565    0.9550    0.9549      3600
+weighted avg     0.9565    0.9550    0.9549      3600
